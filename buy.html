@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell NFTs</title>
+    
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #27a6f5;;
+}
+
+header {
+    
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.nft-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.nft-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 10px 2px 5px rgba(0, 255, 0, 0.2);
+}
+
+.nft-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.sell-button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.sell-button:hover {
+    background: #218838;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+.main1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 120px); 
+}
+
+.signup-form {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.signup-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    
+    border-radius: 5px;
+}
+
+.signup-form button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+        .nft-list {
+            flex-direction: column; 
+            align-items: center; 
+        }
+
+        .nft-item {
+            width: 90%; 
+            margin: 10px 0; 
+        }
+
+        .signup-form {
+            width: 90%; 
+            padding: 30px; 
+        }
+    }
+
+    @media (max-width: 480px) {
+        header {
+            padding: 15px; 
+        }
+
+        .signup-form {
+            padding: 20px; 
+        }
+
+        .signup-form input {
+            padding: 8px; 
+        }
+
+        .signup-form button {
+            padding: 8px; 
+        }
+    }
+</style>
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Buy Your NFTs</h1>
+        <p>List your NFTs for sale and reach a wider audience.</p>
+    </header>
+
+    <main>
+        <section class="nft-list">
+            
+            <div class="nft-item">
+                <img src="./assets/images/adeb11bcd531b77f55ce10c217e50841.avif" alt="NFT 1">
+                <h3>SAN ORIGIN</h3>
+                <p>The SAN Origin NFT collection features 10,000 access tokens illustrated by Cromagnus.</p>
+                <p>Price: 0.5 ETH</p>
+                <button class="sell-button">Buy Now</button>
+            </div>
+            <div class="nft-item">
+                <img src="./assets/images/e1f1a3fa93fbfc6984c3b1f7d848feef.avif" alt="NFT 2">
+                <h3>COCO APE</h3>
+                <p>The Assassin's Guild is a secretive collection of diverse assassins, totaling </p>
+                <p>Price: 1.0 ETH</p>
+                <button class="sell-button">Buy Now</button>
+            </div>
+            <div class="nft-item">
+                <img src="./assets/images/f6c72eb21839b63ad577b311bbbca4b8.avif" alt="NFT 3">
+                <h3>ASSASSAIN'S GUILD</h3>
+                <p>The Assassin's Guild is a secretive collection of diverse assassins, totaling </p>
+                <p>Price: 0.75 ETH</p>
+                <button class="sell-button">Buy Now</button>
+            </div>
+        </section>
+    </main>
+
+    <main class="main1">
+        <form class="signup-form">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Your NFT Marketplace. All rights reserved.</p>
+    </footer>
+</body>
+</html>

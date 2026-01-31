@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell NFTs</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #27a6f5;
+}
+
+header {
+   
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 120px); /* Adjust height based on header/footer */
+}
+
+.sell-nft-form {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.sell-nft-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.sell-nft-form input,
+.sell-nft-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.sell-nft-form button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.sell-nft-form button:hover {
+    background: #218838;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+}
+@media (max-width: 600px) {
+    main {
+        height: auto; 
+        padding: 10px; 
+    }
+
+    .sell-nft-form {
+        padding: 20px; 
+    }
+    .sell-nft-form input,
+    .sell-nft-form textarea {
+        padding: 8px; 
+    }
+
+    .sell-nft-form button {
+        padding: 8px; 
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sell Your NFT</h1>
+        <p>List your NFT for sale and reach potential buyers.</p>
+    </header>
+
+    <main>
+        <form class="sell-nft-form">
+            <label for="nft-title">NFT Title:</label>
+            <input type="text" id="nft-title" name="nft-title" required>
+
+            <label for="nft-description">Description:</label>
+            <textarea id="nft-description" name="nft-description" rows="4" required></textarea>
+
+            <label for="nft-image">Product URL:</label>
+            <input type="url" id="nft-image" name="nft-image" required>
+
+            <label for="nft-price">Price (in ETH):</label>
+            <input type="number" id="nft-price" name="nft-price" step="0.01" required>
+
+            <button type="submit">List NFT for Sale</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Your NFT Marketplace. All rights reserved.</p>
+    </footer>
+</body>
+</html>
